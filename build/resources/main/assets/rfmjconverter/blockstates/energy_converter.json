@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "normal": { "model": "rfmjconverter:energy_converter" }
+  }
+}

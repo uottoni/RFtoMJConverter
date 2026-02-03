@@ -1,0 +1,16 @@
+[
+{
+  "modid": "rfmjconverter",
+  "name": "RF to MJ Converter",
+  "description": "Converte energia RF (Big Reactors) em MJ (BuildCraft)",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["YourName"],
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]

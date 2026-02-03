@@ -1,0 +1,697 @@
+Unsupposrted library path: D:\source\RFtoMJConverter\build\classes\java\api
+Unsupposrted library path: D:\source\RFtoMJConverter\build\resources\api
+Symbol range map extraction starting
+Processing 12 files
+startProcessing "buildcraft/api/mj/IMjConnector.java" md5: f5346073ee73cc7317c99fcda1569c39
+@|buildcraft/api/mj/IMjConnector.java|8|25|buildcraft.api.mj|package|buildcraft.api.mj|(file)
+Class Start: buildcraft.api.mj.IMjConnector
+   @|buildcraft/api/mj/IMjConnector.java|47|59|IMjConnector|class|buildcraft.api.mj.IMjConnector|false
+   Method Start: canConnect(Lbuildcraft/api/mj/IMjConnector;)Z
+      @|buildcraft/api/mj/IMjConnector.java|99|104|other|param|buildcraft.api.mj.IMjConnector|canConnect|(Lbuildcraft/api/mj/IMjConnector;)Z|other|0
+      @|buildcraft/api/mj/IMjConnector.java|75|85|canConnect|method|buildcraft.api.mj.IMjConnector|canConnect|(Lbuildcraft/api/mj/IMjConnector;)Z
+      @|buildcraft/api/mj/IMjConnector.java|86|98|IMjConnector|class|buildcraft.api.mj.IMjConnector|false
+   Method End: canConnect(Lbuildcraft/api/mj/IMjConnector;)Z
+Class End  : buildcraft.api.mj.IMjConnector
+endProcessing "buildcraft/api/mj/IMjConnector.java"
+
+startProcessing "buildcraft/api/mj/IMjPassiveProvider.java" md5: 9158dbe8f837ead29c2940a8d2e232d7
+@|buildcraft/api/mj/IMjPassiveProvider.java|8|25|buildcraft.api.mj|package|buildcraft.api.mj|(file)
+Class Start: buildcraft.api.mj.IMjPassiveProvider
+   @|buildcraft/api/mj/IMjPassiveProvider.java|124|142|IMjPassiveProvider|class|buildcraft.api.mj.IMjPassiveProvider|false
+   Method Start: extractPower(JZ)J
+      @|buildcraft/api/mj/IMjPassiveProvider.java|374|385|microJoules|param|buildcraft.api.mj.IMjPassiveProvider|extractPower|(JZ)J|microJoules|0
+      @|buildcraft/api/mj/IMjPassiveProvider.java|395|403|simulate|param|buildcraft.api.mj.IMjPassiveProvider|extractPower|(JZ)J|simulate|1
+      @|buildcraft/api/mj/IMjPassiveProvider.java|356|368|extractPower|method|buildcraft.api.mj.IMjPassiveProvider|extractPower|(JZ)J
+   Method End: extractPower(JZ)J
+   Method Start: canExtract()Z
+      @|buildcraft/api/mj/IMjPassiveProvider.java|484|494|canExtract|method|buildcraft.api.mj.IMjPassiveProvider|canExtract|()Z
+   Method End: canExtract()Z
+Class End  : buildcraft.api.mj.IMjPassiveProvider
+endProcessing "buildcraft/api/mj/IMjPassiveProvider.java"
+
+startProcessing "buildcraft/api/mj/IMjReceiver.java" md5: 99e091cdf748a267ecedf7ba531d5b3e
+@|buildcraft/api/mj/IMjReceiver.java|8|25|buildcraft.api.mj|package|buildcraft.api.mj|(file)
+Class Start: buildcraft.api.mj.IMjReceiver
+   @|buildcraft/api/mj/IMjReceiver.java|47|58|IMjReceiver|class|buildcraft.api.mj.IMjReceiver|false
+   @|buildcraft/api/mj/IMjReceiver.java|67|79|IMjConnector|class|buildcraft.api.mj.IMjConnector|false
+   Method Start: canReceive()Z
+      @|buildcraft/api/mj/IMjReceiver.java|95|105|canReceive|method|buildcraft.api.mj.IMjReceiver|canReceive|()Z
+   Method End: canReceive()Z
+   Method Start: receivePower(JZ)J
+      @|buildcraft/api/mj/IMjReceiver.java|137|148|microJoules|param|buildcraft.api.mj.IMjReceiver|receivePower|(JZ)J|microJoules|0
+      @|buildcraft/api/mj/IMjReceiver.java|158|166|simulate|param|buildcraft.api.mj.IMjReceiver|receivePower|(JZ)J|simulate|1
+      @|buildcraft/api/mj/IMjReceiver.java|119|131|receivePower|method|buildcraft.api.mj.IMjReceiver|receivePower|(JZ)J
+   Method End: receivePower(JZ)J
+Class End  : buildcraft.api.mj.IMjReceiver
+endProcessing "buildcraft/api/mj/IMjReceiver.java"
+
+startProcessing "buildcraft/api/mj/IMjRedstoneReceiver.java" md5: f9f1fe189dc1471f7a38a8e29a1cc284
+@|buildcraft/api/mj/IMjRedstoneReceiver.java|8|25|buildcraft.api.mj|package|buildcraft.api.mj|(file)
+Class Start: buildcraft.api.mj.IMjRedstoneReceiver
+   @|buildcraft/api/mj/IMjRedstoneReceiver.java|47|66|IMjRedstoneReceiver|class|buildcraft.api.mj.IMjRedstoneReceiver|false
+   @|buildcraft/api/mj/IMjRedstoneReceiver.java|75|86|IMjReceiver|class|buildcraft.api.mj.IMjReceiver|false
+Class End  : buildcraft.api.mj.IMjRedstoneReceiver
+endProcessing "buildcraft/api/mj/IMjRedstoneReceiver.java"
+
+startProcessing "buildcraft/api/mj/MjAPI.java" md5: a46ba7e0b17b1adcecb7551b39630fe9
+@|buildcraft/api/mj/MjAPI.java|8|25|buildcraft.api.mj|package|buildcraft.api.mj|(file)
+Class Start: buildcraft.api.mj.MjAPI
+   @|buildcraft/api/mj/MjAPI.java|208|213|MjAPI|class|buildcraft.api.mj.MjAPI|false
+   @|buildcraft/api/mj/MjAPI.java|289|301|IMjConnector|class|buildcraft.api.mj.IMjConnector|false
+   @|buildcraft/api/mj/MjAPI.java|278|288|Capability|class|net.minecraftforge.common.capabilities.Capability|false
+   @|buildcraft/api/mj/MjAPI.java|222|238|CapabilityInject|class|net.minecraftforge.common.capabilities.CapabilityInject|false
+   @|buildcraft/api/mj/MjAPI.java|239|251|IMjConnector|class|buildcraft.api.mj.IMjConnector|false
+   @|buildcraft/api/mj/MjAPI.java|278|288|Capability|class|net.minecraftforge.common.capabilities.Capability|false
+   @|buildcraft/api/mj/MjAPI.java|289|301|IMjConnector|class|buildcraft.api.mj.IMjConnector|false
+   @|buildcraft/api/mj/MjAPI.java|303|316|CAP_CONNECTOR|field|buildcraft.api.mj.MjAPI|CAP_CONNECTOR|
+   @|buildcraft/api/mj/MjAPI.java|396|407|IMjReceiver|class|buildcraft.api.mj.IMjReceiver|false
+   @|buildcraft/api/mj/MjAPI.java|385|395|Capability|class|net.minecraftforge.common.capabilities.Capability|false
+   @|buildcraft/api/mj/MjAPI.java|330|346|CapabilityInject|class|net.minecraftforge.common.capabilities.CapabilityInject|false
+   @|buildcraft/api/mj/MjAPI.java|347|358|IMjReceiver|class|buildcraft.api.mj.IMjReceiver|false
+   @|buildcraft/api/mj/MjAPI.java|385|395|Capability|class|net.minecraftforge.common.capabilities.Capability|false
+   @|buildcraft/api/mj/MjAPI.java|396|407|IMjReceiver|class|buildcraft.api.mj.IMjReceiver|false
+   @|buildcraft/api/mj/MjAPI.java|409|421|CAP_RECEIVER|field|buildcraft.api.mj.MjAPI|CAP_RECEIVER|
+   @|buildcraft/api/mj/MjAPI.java|509|528|IMjRedstoneReceiver|class|buildcraft.api.mj.IMjRedstoneReceiver|false
+   @|buildcraft/api/mj/MjAPI.java|498|508|Capability|class|net.minecraftforge.common.capabilities.Capability|false
+   @|buildcraft/api/mj/MjAPI.java|435|451|CapabilityInject|class|net.minecraftforge.common.capabilities.CapabilityInject|false
+   @|buildcraft/api/mj/MjAPI.java|452|471|IMjRedstoneReceiver|class|buildcraft.api.mj.IMjRedstoneReceiver|false
+   @|buildcraft/api/mj/MjAPI.java|498|508|Capability|class|net.minecraftforge.common.capabilities.Capability|false
+   @|buildcraft/api/mj/MjAPI.java|509|528|IMjRedstoneReceiver|class|buildcraft.api.mj.IMjRedstoneReceiver|false
+   @|buildcraft/api/mj/MjAPI.java|530|551|CAP_REDSTONE_RECEIVER|field|buildcraft.api.mj.MjAPI|CAP_REDSTONE_RECEIVER|
+   @|buildcraft/api/mj/MjAPI.java|638|656|IMjPassiveProvider|class|buildcraft.api.mj.IMjPassiveProvider|false
+   @|buildcraft/api/mj/MjAPI.java|627|637|Capability|class|net.minecraftforge.common.capabilities.Capability|false
+   @|buildcraft/api/mj/MjAPI.java|565|581|CapabilityInject|class|net.minecraftforge.common.capabilities.CapabilityInject|false
+   @|buildcraft/api/mj/MjAPI.java|582|600|IMjPassiveProvider|class|buildcraft.api.mj.IMjPassiveProvider|false
+   @|buildcraft/api/mj/MjAPI.java|627|637|Capability|class|net.minecraftforge.common.capabilities.Capability|false
+   @|buildcraft/api/mj/MjAPI.java|638|656|IMjPassiveProvider|class|buildcraft.api.mj.IMjPassiveProvider|false
+   @|buildcraft/api/mj/MjAPI.java|658|678|CAP_PASSIVE_PROVIDER|field|buildcraft.api.mj.MjAPI|CAP_PASSIVE_PROVIDER|
+   @|buildcraft/api/mj/MjAPI.java|753|772|ONE_MINECRAFT_JOULE|field|buildcraft.api.mj.MjAPI|ONE_MINECRAFT_JOULE|
+Class End  : buildcraft.api.mj.MjAPI
+endProcessing "buildcraft/api/mj/MjAPI.java"
+
+startProcessing "com/rfmjconverter/RFMJConverter.java" md5: 9b50a8f9596d2cc7713e644f9758a5f5
+@|com/rfmjconverter/RFMJConverter.java|8|25|com.rfmjconverter|package|com.rfmjconverter|(file)
+Class Start: com.rfmjconverter.RFMJConverter
+   @|com/rfmjconverter/RFMJConverter.java|467|470|Mod|class|net.minecraftforge.fml.common.Mod|false
+   @|com/rfmjconverter/RFMJConverter.java|471|476|modid|method|net.minecraftforge.fml.common.Mod|modid|()Ljava/lang/String;
+   @|com/rfmjconverter/RFMJConverter.java|479|492|RFMJConverter|class|com.rfmjconverter.RFMJConverter|false
+   @|com/rfmjconverter/RFMJConverter.java|493|498|MODID|field|com.rfmjconverter.RFMJConverter|MODID
+   @|com/rfmjconverter/RFMJConverter.java|500|504|name|method|net.minecraftforge.fml.common.Mod|name|()Ljava/lang/String;
+   @|com/rfmjconverter/RFMJConverter.java|507|520|RFMJConverter|class|com.rfmjconverter.RFMJConverter|false
+   @|com/rfmjconverter/RFMJConverter.java|521|525|NAME|field|com.rfmjconverter.RFMJConverter|NAME
+   @|com/rfmjconverter/RFMJConverter.java|527|534|version|method|net.minecraftforge.fml.common.Mod|version|()Ljava/lang/String;
+   @|com/rfmjconverter/RFMJConverter.java|537|550|RFMJConverter|class|com.rfmjconverter.RFMJConverter|false
+   @|com/rfmjconverter/RFMJConverter.java|551|558|VERSION|field|com.rfmjconverter.RFMJConverter|VERSION
+   @|com/rfmjconverter/RFMJConverter.java|574|587|RFMJConverter|class|com.rfmjconverter.RFMJConverter|false
+   @|com/rfmjconverter/RFMJConverter.java|615|621|String|class|java.lang.String|false
+   @|com/rfmjconverter/RFMJConverter.java|615|621|String|class|java.lang.String|false
+   @|com/rfmjconverter/RFMJConverter.java|622|627|MODID|field|com.rfmjconverter.RFMJConverter|MODID|
+   @|com/rfmjconverter/RFMJConverter.java|672|678|String|class|java.lang.String|false
+   @|com/rfmjconverter/RFMJConverter.java|672|678|String|class|java.lang.String|false
+   @|com/rfmjconverter/RFMJConverter.java|679|683|NAME|field|com.rfmjconverter.RFMJConverter|NAME|
+   @|com/rfmjconverter/RFMJConverter.java|733|739|String|class|java.lang.String|false
+   @|com/rfmjconverter/RFMJConverter.java|733|739|String|class|java.lang.String|false
+   @|com/rfmjconverter/RFMJConverter.java|740|747|VERSION|field|com.rfmjconverter.RFMJConverter|VERSION|
+   @|com/rfmjconverter/RFMJConverter.java|797|810|RFMJConverter|class|com.rfmjconverter.RFMJConverter|false
+   @|com/rfmjconverter/RFMJConverter.java|765|777|Mod.Instance|class|net.minecraftforge.fml.common.Mod.Instance|false
+   @|com/rfmjconverter/RFMJConverter.java|797|810|RFMJConverter|class|com.rfmjconverter.RFMJConverter|false
+   @|com/rfmjconverter/RFMJConverter.java|811|819|instance|field|com.rfmjconverter.RFMJConverter|instance|
+   @|com/rfmjconverter/RFMJConverter.java|963|974|CommonProxy|class|com.rfmjconverter.proxy.CommonProxy|false
+   @|com/rfmjconverter/RFMJConverter.java|829|839|SidedProxy|class|net.minecraftforge.fml.common.SidedProxy|false
+   @|com/rfmjconverter/RFMJConverter.java|840|850|clientSide|method|net.minecraftforge.fml.common.SidedProxy|clientSide|()Ljava/lang/String;
+   @|com/rfmjconverter/RFMJConverter.java|892|902|serverSide|method|net.minecraftforge.fml.common.SidedProxy|serverSide|()Ljava/lang/String;
+   @|com/rfmjconverter/RFMJConverter.java|963|974|CommonProxy|class|com.rfmjconverter.proxy.CommonProxy|false
+   @|com/rfmjconverter/RFMJConverter.java|975|980|proxy|field|com.rfmjconverter.RFMJConverter|proxy|
+   @|com/rfmjconverter/RFMJConverter.java|1003|1009|Logger|class|org.apache.logging.log4j.Logger|false
+   @|com/rfmjconverter/RFMJConverter.java|1003|1009|Logger|class|org.apache.logging.log4j.Logger|false
+   @|com/rfmjconverter/RFMJConverter.java|1010|1016|logger|field|com.rfmjconverter.RFMJConverter|logger|
+   Method Start: preInit(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V
+      @|com/rfmjconverter/RFMJConverter.java|1094|1099|event|param|com.rfmjconverter.RFMJConverter|preInit|(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V|event|0
+      @|com/rfmjconverter/RFMJConverter.java|1026|1042|Mod.EventHandler|class|net.minecraftforge.fml.common.Mod.EventHandler|false
+      @|com/rfmjconverter/RFMJConverter.java|1060|1067|preInit|method|com.rfmjconverter.RFMJConverter|preInit|(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V
+      @|com/rfmjconverter/RFMJConverter.java|1068|1093|FMLPreInitializationEvent|class|net.minecraftforge.fml.common.event.FMLPreInitializationEvent|false
+      @|com/rfmjconverter/RFMJConverter.java|1112|1118|logger|field|com.rfmjconverter.RFMJConverter|logger
+      @|com/rfmjconverter/RFMJConverter.java|1121|1126|event|param|com.rfmjconverter.RFMJConverter|preInit|(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V|event|0
+      @|com/rfmjconverter/RFMJConverter.java|1127|1136|getModLog|method|net.minecraftforge.fml.common.event.FMLPreInitializationEvent|getModLog|()Lorg/apache/logging/log4j/Logger;
+      @|com/rfmjconverter/RFMJConverter.java|1149|1158|ModBlocks|class|com.rfmjconverter.blocks.ModBlocks|false
+      @|com/rfmjconverter/RFMJConverter.java|1159|1163|init|method|com.rfmjconverter.blocks.ModBlocks|init|()V
+      @|com/rfmjconverter/RFMJConverter.java|1176|1181|proxy|field|com.rfmjconverter.RFMJConverter|proxy
+      @|com/rfmjconverter/RFMJConverter.java|1182|1189|preInit|method|com.rfmjconverter.proxy.CommonProxy|preInit|(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V
+      @|com/rfmjconverter/RFMJConverter.java|1190|1195|event|param|com.rfmjconverter.RFMJConverter|preInit|(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V|event|0
+   Method End: preInit(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V
+   Method Start: init(Lnet/minecraftforge/fml/common/event/FMLInitializationEvent;)V
+      @|com/rfmjconverter/RFMJConverter.java|1275|1280|event|param|com.rfmjconverter.RFMJConverter|init|(Lnet/minecraftforge/fml/common/event/FMLInitializationEvent;)V|event|0
+      @|com/rfmjconverter/RFMJConverter.java|1213|1229|Mod.EventHandler|class|net.minecraftforge.fml.common.Mod.EventHandler|false
+      @|com/rfmjconverter/RFMJConverter.java|1247|1251|init|method|com.rfmjconverter.RFMJConverter|init|(Lnet/minecraftforge/fml/common/event/FMLInitializationEvent;)V
+      @|com/rfmjconverter/RFMJConverter.java|1252|1274|FMLInitializationEvent|class|net.minecraftforge.fml.common.event.FMLInitializationEvent|false
+      @|com/rfmjconverter/RFMJConverter.java|1293|1298|proxy|field|com.rfmjconverter.RFMJConverter|proxy
+      @|com/rfmjconverter/RFMJConverter.java|1299|1303|init|method|com.rfmjconverter.proxy.CommonProxy|init|(Lnet/minecraftforge/fml/common/event/FMLInitializationEvent;)V
+      @|com/rfmjconverter/RFMJConverter.java|1304|1309|event|param|com.rfmjconverter.RFMJConverter|init|(Lnet/minecraftforge/fml/common/event/FMLInitializationEvent;)V|event|0
+   Method End: init(Lnet/minecraftforge/fml/common/event/FMLInitializationEvent;)V
+   Method Start: postInit(Lnet/minecraftforge/fml/common/event/FMLPostInitializationEvent;)V
+      @|com/rfmjconverter/RFMJConverter.java|1397|1402|event|param|com.rfmjconverter.RFMJConverter|postInit|(Lnet/minecraftforge/fml/common/event/FMLPostInitializationEvent;)V|event|0
+      @|com/rfmjconverter/RFMJConverter.java|1327|1343|Mod.EventHandler|class|net.minecraftforge.fml.common.Mod.EventHandler|false
+      @|com/rfmjconverter/RFMJConverter.java|1361|1369|postInit|method|com.rfmjconverter.RFMJConverter|postInit|(Lnet/minecraftforge/fml/common/event/FMLPostInitializationEvent;)V
+      @|com/rfmjconverter/RFMJConverter.java|1370|1396|FMLPostInitializationEvent|class|net.minecraftforge.fml.common.event.FMLPostInitializationEvent|false
+      @|com/rfmjconverter/RFMJConverter.java|1415|1420|proxy|field|com.rfmjconverter.RFMJConverter|proxy
+      @|com/rfmjconverter/RFMJConverter.java|1421|1429|postInit|method|com.rfmjconverter.proxy.CommonProxy|postInit|(Lnet/minecraftforge/fml/common/event/FMLPostInitializationEvent;)V
+      @|com/rfmjconverter/RFMJConverter.java|1430|1435|event|param|com.rfmjconverter.RFMJConverter|postInit|(Lnet/minecraftforge/fml/common/event/FMLPostInitializationEvent;)V|event|0
+   Method End: postInit(Lnet/minecraftforge/fml/common/event/FMLPostInitializationEvent;)V
+Class End  : com.rfmjconverter.RFMJConverter
+endProcessing "com/rfmjconverter/RFMJConverter.java"
+
+startProcessing "com/rfmjconverter/blocks/BlockEnergyConverter.java" md5: 40662bab1563568e34b44fe522b4a015
+@|com/rfmjconverter/blocks/BlockEnergyConverter.java|8|32|com.rfmjconverter.blocks|package|com.rfmjconverter.blocks|(file)
+Class Start: com.rfmjconverter.blocks.BlockEnergyConverter
+   @|com/rfmjconverter/blocks/BlockEnergyConverter.java|922|942|BlockEnergyConverter|class|com.rfmjconverter.blocks.BlockEnergyConverter|false
+   @|com/rfmjconverter/blocks/BlockEnergyConverter.java|951|956|Block|class|net.minecraft.block.Block|false
+   @|com/rfmjconverter/blocks/BlockEnergyConverter.java|968|987|ITileEntityProvider|class|net.minecraft.block.ITileEntityProvider|false
+   Method Start: BlockEnergyConverter()V
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1008|1028|BlockEnergyConverter|method|com.rfmjconverter.blocks.BlockEnergyConverter|BlockEnergyConverter|()V
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1048|1056|Material|class|net.minecraft.block.material.Material|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1057|1061|IRON|field|net.minecraft.block.material.Material|IRON
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1073|1090|setTranslationKey|method|net.minecraft.block.Block|setTranslationKey|(Ljava/lang/String;)Lnet/minecraft/block/Block;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1091|1104|RFMJConverter|class|com.rfmjconverter.RFMJConverter|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1105|1110|MODID|field|com.rfmjconverter.RFMJConverter|MODID
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1144|1159|setRegistryName|method|net.minecraftforge.registries.IForgeRegistryEntry.Impl|setRegistryName|(Ljava/lang/String;)Lnet/minecraftforge/registries/IForgeRegistryEntry;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1190|1204|setCreativeTab|method|net.minecraft.block.Block|setCreativeTab|(Lnet/minecraft/creativetab/CreativeTabs;)Lnet/minecraft/block/Block;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1205|1243|net.minecraft.creativetab.CreativeTabs|class|net.minecraft.creativetab.CreativeTabs|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1244|1252|REDSTONE|field|net.minecraft.creativetab.CreativeTabs|REDSTONE
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1264|1275|setHardness|method|net.minecraft.block.Block|setHardness|(F)Lnet/minecraft/block/Block;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1292|1305|setResistance|method|net.minecraft.block.Block|setResistance|(F)Lnet/minecraft/block/Block;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1323|1338|setHarvestLevel|method|net.minecraft.block.Block|setHarvestLevel|(Ljava/lang/String;I)V
+   Method End: BlockEnergyConverter()V
+   Method Start: createNewTileEntity(Lnet/minecraft/world/World;I)Lnet/minecraft/tileentity/TileEntity;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1427|1434|worldIn|param|com.rfmjconverter.blocks.BlockEnergyConverter|createNewTileEntity|(Lnet/minecraft/world/World;I)Lnet/minecraft/tileentity/TileEntity;|worldIn|0
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1440|1444|meta|param|com.rfmjconverter.blocks.BlockEnergyConverter|createNewTileEntity|(Lnet/minecraft/world/World;I)Lnet/minecraft/tileentity/TileEntity;|meta|1
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1369|1377|Override|class|java.lang.Override|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1390|1400|TileEntity|class|net.minecraft.tileentity.TileEntity|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1401|1420|createNewTileEntity|method|net.minecraft.block.ITileEntityProvider|createNewTileEntity|(Lnet/minecraft/world/World;I)Lnet/minecraft/tileentity/TileEntity;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1421|1426|World|class|net.minecraft.world.World|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1468|1487|TileEnergyConverter|class|com.rfmjconverter.tiles.TileEnergyConverter|false
+   Method End: createNewTileEntity(Lnet/minecraft/world/World;I)Lnet/minecraft/tileentity/TileEntity;
+   Method Start: onBlockActivated(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1558|1565|worldIn|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|worldIn|0
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1576|1579|pos|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|pos|1
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1593|1598|state|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|state|2
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1613|1621|playerIn|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|playerIn|3
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1668|1672|hand|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|hand|4
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1685|1691|facing|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|facing|5
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1699|1703|hitX|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|hitX|6
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1711|1715|hitY|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|hitY|7
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1723|1727|hitZ|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|hitZ|8
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1506|1514|Override|class|java.lang.Override|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1535|1551|onBlockActivated|method|net.minecraft.block.Block|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1552|1557|World|class|net.minecraft.world.World|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1567|1575|BlockPos|class|net.minecraft.util.math.BlockPos|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1581|1592|IBlockState|class|net.minecraft.block.state.IBlockState|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1600|1612|EntityPlayer|class|net.minecraft.entity.player.EntityPlayer|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1659|1667|EnumHand|class|net.minecraft.util.EnumHand|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1674|1684|EnumFacing|class|net.minecraft.util.EnumFacing|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1745|1752|worldIn|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|worldIn|0
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1753|1761|isRemote|field|net.minecraft.world.World|isRemote
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1778|1788|TileEntity|class|net.minecraft.tileentity.TileEntity|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1794|1801|worldIn|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|worldIn|0
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1802|1815|getTileEntity|method|net.minecraft.world.IBlockAccess|getTileEntity|(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/tileentity/TileEntity;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1816|1819|pos|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|pos|1
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1853|1872|TileEnergyConverter|class|com.rfmjconverter.tiles.TileEnergyConverter|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1893|1912|TileEnergyConverter|class|com.rfmjconverter.tiles.TileEnergyConverter|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1926|1945|TileEnergyConverter|class|com.rfmjconverter.tiles.TileEnergyConverter|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1968|1976|playerIn|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|playerIn|3
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1977|1988|sendMessage|method|net.minecraft.command.ICommandSender|sendMessage|(Lnet/minecraft/util/text/ITextComponent;)V
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|1993|2012|TextComponentString|class|net.minecraft.util.text.TextComponentString|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2073|2081|playerIn|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|playerIn|3
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2082|2093|sendMessage|method|net.minecraft.command.ICommandSender|sendMessage|(Lnet/minecraft/util/text/ITextComponent;)V
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2098|2117|TextComponentString|class|net.minecraft.util.text.TextComponentString|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2140|2146|String|class|java.lang.String|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2147|2153|format|method|java.lang.String|format|(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2209|2224|getEnergyStored|method|com.rfmjconverter.tiles.TileEnergyConverter|getEnergyStored|()I
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2238|2256|getMaxEnergyStored|method|com.rfmjconverter.tiles.TileEnergyConverter|getMaxEnergyStored|()I
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2298|2306|playerIn|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|playerIn|3
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2307|2318|sendMessage|method|net.minecraft.command.ICommandSender|sendMessage|(Lnet/minecraft/util/text/ITextComponent;)V
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2323|2342|TextComponentString|class|net.minecraft.util.text.TextComponentString|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2462|2470|playerIn|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|playerIn|3
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2471|2482|sendMessage|method|net.minecraft.command.ICommandSender|sendMessage|(Lnet/minecraft/util/text/ITextComponent;)V
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2487|2506|TextComponentString|class|net.minecraft.util.text.TextComponentString|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2555|2565|EnumFacing|class|net.minecraft.util.EnumFacing|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2572|2582|EnumFacing|class|net.minecraft.util.EnumFacing|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2583|2589|values|method|net.minecraft.util.EnumFacing|values|()[Lnet/minecraft/util/EnumFacing;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2616|2626|TileEntity|class|net.minecraft.tileentity.TileEntity|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2640|2647|worldIn|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|worldIn|0
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2648|2661|getTileEntity|method|net.minecraft.world.IBlockAccess|getTileEntity|(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/tileentity/TileEntity;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2662|2665|pos|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|pos|1
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2666|2672|offset|method|net.minecraft.util.math.BlockPos|offset|(Lnet/minecraft/util/EnumFacing;)Lnet/minecraft/util/math/BlockPos;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2752|2758|String|class|java.lang.String|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2782|2790|getClass|method|java.lang.Object|getClass|()Ljava/lang/Class;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2793|2806|getSimpleName|method|java.lang.Class|getSimpleName|()Ljava/lang/String;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2868|2881|hasCapability|method|net.minecraftforge.common.capabilities.ICapabilityProvider|hasCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Z
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2882|2905|buildcraft.api.mj.MjAPI|class|buildcraft.api.mj.MjAPI|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2906|2918|CAP_RECEIVER|field|buildcraft.api.mj.MjAPI|CAP_RECEIVER
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2924|2935|getOpposite|method|net.minecraft.util.EnumFacing|getOpposite|()Lnet/minecraft/util/EnumFacing;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|2998|3011|hasCapability|method|net.minecraftforge.common.capabilities.ICapabilityProvider|hasCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Z
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3012|3035|buildcraft.api.mj.MjAPI|class|buildcraft.api.mj.MjAPI|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3036|3057|CAP_REDSTONE_RECEIVER|field|buildcraft.api.mj.MjAPI|CAP_REDSTONE_RECEIVER
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3063|3074|getOpposite|method|net.minecraft.util.EnumFacing|getOpposite|()Lnet/minecraft/util/EnumFacing;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3104|3110|String|class|java.lang.String|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3202|3210|playerIn|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|playerIn|3
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3211|3222|sendMessage|method|net.minecraft.command.ICommandSender|sendMessage|(Lnet/minecraft/util/text/ITextComponent;)V
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3227|3246|TextComponentString|class|net.minecraft.util.text.TextComponentString|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3277|3283|String|class|java.lang.String|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3284|3290|format|method|java.lang.String|format|(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3312|3319|getName|method|net.minecraft.util.IStringSerializable|getName|()Ljava/lang/String;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3446|3454|playerIn|param|com.rfmjconverter.blocks.BlockEnergyConverter|onBlockActivated|(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z|playerIn|3
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3455|3466|sendMessage|method|net.minecraft.command.ICommandSender|sendMessage|(Lnet/minecraft/util/text/ITextComponent;)V
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3471|3490|TextComponentString|class|net.minecraft.util.text.TextComponentString|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3513|3519|String|class|java.lang.String|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3520|3526|format|method|java.lang.String|format|(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3568|3582|getTotalMjSent|method|com.rfmjconverter.tiles.TileEnergyConverter|getTotalMjSent|()J
+   Method End: onBlockActivated(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z
+   Method Start: initModel()V
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3680|3688|SideOnly|class|net.minecraftforge.fml.relauncher.SideOnly|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3689|3693|Side|class|net.minecraftforge.fml.relauncher.Side|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3694|3700|CLIENT|field|net.minecraftforge.fml.relauncher.Side|CLIENT
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3719|3728|initModel|method|com.rfmjconverter.blocks.BlockEnergyConverter|initModel|()V
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3742|3753|ModelLoader|class|net.minecraftforge.client.model.ModelLoader|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3754|3784|setCustomModelResourceLocation|method|net.minecraftforge.client.model.ModelLoader|setCustomModelResourceLocation|(Lnet/minecraft/item/Item;ILnet/minecraft/client/renderer/block/model/ModelResourceLocation;)V
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3785|3789|Item|class|net.minecraft.item.Item|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3790|3806|getItemFromBlock|method|net.minecraft.item.Item|getItemFromBlock|(Lnet/minecraft/block/Block;)Lnet/minecraft/item/Item;
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3835|3856|ModelResourceLocation|class|net.minecraft.client.renderer.block.model.ModelResourceLocation|false
+      @|com/rfmjconverter/blocks/BlockEnergyConverter.java|3857|3872|getRegistryName|method|net.minecraftforge.registries.IForgeRegistryEntry|getRegistryName|()Lnet/minecraft/util/ResourceLocation;
+   Method End: initModel()V
+Class End  : com.rfmjconverter.blocks.BlockEnergyConverter
+endProcessing "com/rfmjconverter/blocks/BlockEnergyConverter.java"
+
+startProcessing "com/rfmjconverter/blocks/ModBlocks.java" md5: 9d0f44e24a5fe8caf1d70d7fc5bc3099
+@|com/rfmjconverter/blocks/ModBlocks.java|8|32|com.rfmjconverter.blocks|package|com.rfmjconverter.blocks|(file)
+Class Start: com.rfmjconverter.blocks.ModBlocks
+   @|com/rfmjconverter/blocks/ModBlocks.java|518|540|Mod.EventBusSubscriber|class|net.minecraftforge.fml.common.Mod.EventBusSubscriber|false
+   @|com/rfmjconverter/blocks/ModBlocks.java|555|564|ModBlocks|class|com.rfmjconverter.blocks.ModBlocks|false
+   @|com/rfmjconverter/blocks/ModBlocks.java|592|612|BlockEnergyConverter|class|com.rfmjconverter.blocks.BlockEnergyConverter|false
+   @|com/rfmjconverter/blocks/ModBlocks.java|592|612|BlockEnergyConverter|class|com.rfmjconverter.blocks.BlockEnergyConverter|false
+   @|com/rfmjconverter/blocks/ModBlocks.java|613|628|energyConverter|field|com.rfmjconverter.blocks.ModBlocks|energyConverter|
+   Method Start: init()V
+      @|com/rfmjconverter/blocks/ModBlocks.java|656|660|init|method|com.rfmjconverter.blocks.ModBlocks|init|()V
+      @|com/rfmjconverter/blocks/ModBlocks.java|674|689|energyConverter|field|com.rfmjconverter.blocks.ModBlocks|energyConverter
+      @|com/rfmjconverter/blocks/ModBlocks.java|696|716|BlockEnergyConverter|class|com.rfmjconverter.blocks.BlockEnergyConverter|false
+      @|com/rfmjconverter/blocks/ModBlocks.java|729|741|GameRegistry|class|net.minecraftforge.fml.common.registry.GameRegistry|false
+      @|com/rfmjconverter/blocks/ModBlocks.java|742|760|registerTileEntity|method|net.minecraftforge.fml.common.registry.GameRegistry|registerTileEntity|(Ljava/lang/Class;Ljava/lang/String;)V
+      @|com/rfmjconverter/blocks/ModBlocks.java|761|780|TileEnergyConverter|class|com.rfmjconverter.tiles.TileEnergyConverter|false
+   Method End: init()V
+   Method Start: initModels()V
+      @|com/rfmjconverter/blocks/ModBlocks.java|824|832|SideOnly|class|net.minecraftforge.fml.relauncher.SideOnly|false
+      @|com/rfmjconverter/blocks/ModBlocks.java|833|837|Side|class|net.minecraftforge.fml.relauncher.Side|false
+      @|com/rfmjconverter/blocks/ModBlocks.java|838|844|CLIENT|field|net.minecraftforge.fml.relauncher.Side|CLIENT
+      @|com/rfmjconverter/blocks/ModBlocks.java|870|880|initModels|method|com.rfmjconverter.blocks.ModBlocks|initModels|()V
+      @|com/rfmjconverter/blocks/ModBlocks.java|894|909|energyConverter|field|com.rfmjconverter.blocks.ModBlocks|energyConverter
+      @|com/rfmjconverter/blocks/ModBlocks.java|910|919|initModel|method|com.rfmjconverter.blocks.BlockEnergyConverter|initModel|()V
+   Method End: initModels()V
+   Method Start: registerBlocks(Lnet/minecraftforge/event/RegistryEvent$Register;)V
+      @|com/rfmjconverter/blocks/ModBlocks.java|1022|1027|event|param|com.rfmjconverter.blocks.ModBlocks|registerBlocks|(Lnet/minecraftforge/event/RegistryEvent$Register;)V|event|0
+      @|com/rfmjconverter/blocks/ModBlocks.java|938|952|SubscribeEvent|class|net.minecraftforge.fml.common.eventhandler.SubscribeEvent|false
+      @|com/rfmjconverter/blocks/ModBlocks.java|977|991|registerBlocks|method|com.rfmjconverter.blocks.ModBlocks|registerBlocks|(Lnet/minecraftforge/event/RegistryEvent$Register;)V
+      @|com/rfmjconverter/blocks/ModBlocks.java|992|1014|RegistryEvent.Register|class|net.minecraftforge.event.RegistryEvent.Register|false
+      @|com/rfmjconverter/blocks/ModBlocks.java|1015|1020|Block|class|net.minecraft.block.Block|false
+      @|com/rfmjconverter/blocks/ModBlocks.java|1040|1045|event|param|com.rfmjconverter.blocks.ModBlocks|registerBlocks|(Lnet/minecraftforge/event/RegistryEvent$Register;)V|event|0
+      @|com/rfmjconverter/blocks/ModBlocks.java|1046|1057|getRegistry|method|net.minecraftforge.event.RegistryEvent.Register|getRegistry|()Lnet/minecraftforge/registries/IForgeRegistry;
+      @|com/rfmjconverter/blocks/ModBlocks.java|1060|1071|registerAll|method|net.minecraftforge.registries.IForgeRegistry|registerAll|([Lnet/minecraftforge/registries/IForgeRegistryEntry;)V
+      @|com/rfmjconverter/blocks/ModBlocks.java|1072|1087|energyConverter|field|com.rfmjconverter.blocks.ModBlocks|energyConverter
+   Method End: registerBlocks(Lnet/minecraftforge/event/RegistryEvent$Register;)V
+   Method Start: registerItems(Lnet/minecraftforge/event/RegistryEvent$Register;)V
+      @|com/rfmjconverter/blocks/ModBlocks.java|1187|1192|event|param|com.rfmjconverter.blocks.ModBlocks|registerItems|(Lnet/minecraftforge/event/RegistryEvent$Register;)V|event|0
+      @|com/rfmjconverter/blocks/ModBlocks.java|1105|1119|SubscribeEvent|class|net.minecraftforge.fml.common.eventhandler.SubscribeEvent|false
+      @|com/rfmjconverter/blocks/ModBlocks.java|1144|1157|registerItems|method|com.rfmjconverter.blocks.ModBlocks|registerItems|(Lnet/minecraftforge/event/RegistryEvent$Register;)V
+      @|com/rfmjconverter/blocks/ModBlocks.java|1158|1180|RegistryEvent.Register|class|net.minecraftforge.event.RegistryEvent.Register|false
+      @|com/rfmjconverter/blocks/ModBlocks.java|1181|1185|Item|class|net.minecraft.item.Item|false
+      @|com/rfmjconverter/blocks/ModBlocks.java|1205|1210|event|param|com.rfmjconverter.blocks.ModBlocks|registerItems|(Lnet/minecraftforge/event/RegistryEvent$Register;)V|event|0
+      @|com/rfmjconverter/blocks/ModBlocks.java|1211|1222|getRegistry|method|net.minecraftforge.event.RegistryEvent.Register|getRegistry|()Lnet/minecraftforge/registries/IForgeRegistry;
+      @|com/rfmjconverter/blocks/ModBlocks.java|1225|1236|registerAll|method|net.minecraftforge.registries.IForgeRegistry|registerAll|([Lnet/minecraftforge/registries/IForgeRegistryEntry;)V
+      @|com/rfmjconverter/blocks/ModBlocks.java|1255|1264|ItemBlock|class|net.minecraft.item.ItemBlock|false
+      @|com/rfmjconverter/blocks/ModBlocks.java|1265|1280|energyConverter|field|com.rfmjconverter.blocks.ModBlocks|energyConverter
+      @|com/rfmjconverter/blocks/ModBlocks.java|1282|1297|setRegistryName|method|net.minecraftforge.registries.IForgeRegistryEntry|setRegistryName|(Lnet/minecraft/util/ResourceLocation;)Ljava/lang/Object;
+      @|com/rfmjconverter/blocks/ModBlocks.java|1298|1313|energyConverter|field|com.rfmjconverter.blocks.ModBlocks|energyConverter
+      @|com/rfmjconverter/blocks/ModBlocks.java|1314|1329|getRegistryName|method|net.minecraftforge.registries.IForgeRegistryEntry|getRegistryName|()Lnet/minecraft/util/ResourceLocation;
+   Method End: registerItems(Lnet/minecraftforge/event/RegistryEvent$Register;)V
+Class End  : com.rfmjconverter.blocks.ModBlocks
+endProcessing "com/rfmjconverter/blocks/ModBlocks.java"
+
+startProcessing "com/rfmjconverter/proxy/ClientProxy.java" md5: 66c972d4e8f8dffb5bf1f11a14e46d67
+@|com/rfmjconverter/proxy/ClientProxy.java|8|31|com.rfmjconverter.proxy|package|com.rfmjconverter.proxy|(file)
+Class Start: com.rfmjconverter.proxy.ClientProxy
+   @|com/rfmjconverter/proxy/ClientProxy.java|166|177|ClientProxy|class|com.rfmjconverter.proxy.ClientProxy|false
+   @|com/rfmjconverter/proxy/ClientProxy.java|186|197|CommonProxy|class|com.rfmjconverter.proxy.CommonProxy|false
+   Method Start: preInit(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V
+      @|com/rfmjconverter/proxy/ClientProxy.java|266|271|event|param|com.rfmjconverter.proxy.ClientProxy|preInit|(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V|event|0
+      @|com/rfmjconverter/proxy/ClientProxy.java|206|214|Override|class|java.lang.Override|false
+      @|com/rfmjconverter/proxy/ClientProxy.java|232|239|preInit|method|com.rfmjconverter.proxy.CommonProxy|preInit|(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V
+      @|com/rfmjconverter/proxy/ClientProxy.java|240|265|FMLPreInitializationEvent|class|net.minecraftforge.fml.common.event.FMLPreInitializationEvent|false
+      @|com/rfmjconverter/proxy/ClientProxy.java|290|297|preInit|method|com.rfmjconverter.proxy.CommonProxy|preInit|(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V
+      @|com/rfmjconverter/proxy/ClientProxy.java|298|303|event|param|com.rfmjconverter.proxy.ClientProxy|preInit|(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V|event|0
+      @|com/rfmjconverter/proxy/ClientProxy.java|315|324|ModBlocks|class|com.rfmjconverter.blocks.ModBlocks|false
+      @|com/rfmjconverter/proxy/ClientProxy.java|325|335|initModels|method|com.rfmjconverter.blocks.ModBlocks|initModels|()V
+   Method End: preInit(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V
+Class End  : com.rfmjconverter.proxy.ClientProxy
+endProcessing "com/rfmjconverter/proxy/ClientProxy.java"
+
+startProcessing "com/rfmjconverter/proxy/CommonProxy.java" md5: 8fd074be8778b9957159235cf14dccc2
+@|com/rfmjconverter/proxy/CommonProxy.java|8|31|com.rfmjconverter.proxy|package|com.rfmjconverter.proxy|(file)
+Class Start: com.rfmjconverter.proxy.CommonProxy
+   @|com/rfmjconverter/proxy/CommonProxy.java|262|273|CommonProxy|class|com.rfmjconverter.proxy.CommonProxy|false
+   Method Start: preInit(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V
+      @|com/rfmjconverter/proxy/CommonProxy.java|327|332|event|param|com.rfmjconverter.proxy.CommonProxy|preInit|(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V|event|0
+      @|com/rfmjconverter/proxy/CommonProxy.java|293|300|preInit|method|com.rfmjconverter.proxy.CommonProxy|preInit|(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V
+      @|com/rfmjconverter/proxy/CommonProxy.java|301|326|FMLPreInitializationEvent|class|net.minecraftforge.fml.common.event.FMLPreInitializationEvent|false
+   Method End: preInit(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V
+   Method Start: init(Lnet/minecraftforge/fml/common/event/FMLInitializationEvent;)V
+      @|com/rfmjconverter/proxy/CommonProxy.java|390|395|event|param|com.rfmjconverter.proxy.CommonProxy|init|(Lnet/minecraftforge/fml/common/event/FMLInitializationEvent;)V|event|0
+      @|com/rfmjconverter/proxy/CommonProxy.java|362|366|init|method|com.rfmjconverter.proxy.CommonProxy|init|(Lnet/minecraftforge/fml/common/event/FMLInitializationEvent;)V
+      @|com/rfmjconverter/proxy/CommonProxy.java|367|389|FMLInitializationEvent|class|net.minecraftforge.fml.common.event.FMLInitializationEvent|false
+   Method End: init(Lnet/minecraftforge/fml/common/event/FMLInitializationEvent;)V
+   Method Start: postInit(Lnet/minecraftforge/fml/common/event/FMLPostInitializationEvent;)V
+      @|com/rfmjconverter/proxy/CommonProxy.java|461|466|event|param|com.rfmjconverter.proxy.CommonProxy|postInit|(Lnet/minecraftforge/fml/common/event/FMLPostInitializationEvent;)V|event|0
+      @|com/rfmjconverter/proxy/CommonProxy.java|425|433|postInit|method|com.rfmjconverter.proxy.CommonProxy|postInit|(Lnet/minecraftforge/fml/common/event/FMLPostInitializationEvent;)V
+      @|com/rfmjconverter/proxy/CommonProxy.java|434|460|FMLPostInitializationEvent|class|net.minecraftforge.fml.common.event.FMLPostInitializationEvent|false
+   Method End: postInit(Lnet/minecraftforge/fml/common/event/FMLPostInitializationEvent;)V
+Class End  : com.rfmjconverter.proxy.CommonProxy
+endProcessing "com/rfmjconverter/proxy/CommonProxy.java"
+
+startProcessing "com/rfmjconverter/proxy/ServerProxy.java" md5: f1ed27a34fb06686b06eaf60f13ed8dc
+@|com/rfmjconverter/proxy/ServerProxy.java|8|31|com.rfmjconverter.proxy|package|com.rfmjconverter.proxy|(file)
+Class Start: com.rfmjconverter.proxy.ServerProxy
+   @|com/rfmjconverter/proxy/ServerProxy.java|49|60|ServerProxy|class|com.rfmjconverter.proxy.ServerProxy|false
+   @|com/rfmjconverter/proxy/ServerProxy.java|69|80|CommonProxy|class|com.rfmjconverter.proxy.CommonProxy|false
+Class End  : com.rfmjconverter.proxy.ServerProxy
+endProcessing "com/rfmjconverter/proxy/ServerProxy.java"
+
+startProcessing "com/rfmjconverter/tiles/TileEnergyConverter.java" md5: 23f419f39462f406ef4d54a0eb79088c
+@|com/rfmjconverter/tiles/TileEnergyConverter.java|8|31|com.rfmjconverter.tiles|package|com.rfmjconverter.tiles|(file)
+Class Start: com.rfmjconverter.tiles.TileEnergyConverter
+   @|com/rfmjconverter/tiles/TileEnergyConverter.java|526|545|TileEnergyConverter|class|com.rfmjconverter.tiles.TileEnergyConverter|false
+   @|com/rfmjconverter/tiles/TileEnergyConverter.java|554|564|TileEntity|class|net.minecraft.tileentity.TileEntity|false
+   @|com/rfmjconverter/tiles/TileEnergyConverter.java|576|585|ITickable|class|net.minecraft.util.ITickable|false
+   @|com/rfmjconverter/tiles/TileEnergyConverter.java|587|602|IEnergyReceiver|class|cofh.redstoneflux.api.IEnergyReceiver|false
+   @|com/rfmjconverter/tiles/TileEnergyConverter.java|641|655|MAX_RF_STORAGE|field|com.rfmjconverter.tiles.TileEnergyConverter|MAX_RF_STORAGE|
+   @|com/rfmjconverter/tiles/TileEnergyConverter.java|696|710|RF_TO_MJ_RATIO|field|com.rfmjconverter.tiles.TileEnergyConverter|RF_TO_MJ_RATIO|
+   @|com/rfmjconverter/tiles/TileEnergyConverter.java|763|775|MAX_RF_INPUT|field|com.rfmjconverter.tiles.TileEnergyConverter|MAX_RF_INPUT|
+   @|com/rfmjconverter/tiles/TileEnergyConverter.java|816|831|MJ_MICRO_PER_MJ|field|com.rfmjconverter.tiles.TileEnergyConverter|MJ_MICRO_PER_MJ|
+   @|com/rfmjconverter/tiles/TileEnergyConverter.java|906|928|CACHE_REFRESH_INTERVAL|field|com.rfmjconverter.tiles.TileEnergyConverter|CACHE_REFRESH_INTERVAL|
+   @|com/rfmjconverter/tiles/TileEnergyConverter.java|1005|1017|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored|
+   @|com/rfmjconverter/tiles/TileEnergyConverter.java|1040|1062|ticksSinceLastTransfer|field|com.rfmjconverter.tiles.TileEnergyConverter|ticksSinceLastTransfer|
+   @|com/rfmjconverter/tiles/TileEnergyConverter.java|1086|1097|totalMjSent|field|com.rfmjconverter.tiles.TileEnergyConverter|totalMjSent|
+   @|com/rfmjconverter/tiles/TileEnergyConverter.java|1122|1138|MjBatteryWrapper|class|com.rfmjconverter.tiles.TileEnergyConverter.MjBatteryWrapper|false
+   @|com/rfmjconverter/tiles/TileEnergyConverter.java|1122|1138|MjBatteryWrapper|class|com.rfmjconverter.tiles.TileEnergyConverter.MjBatteryWrapper|false
+   @|com/rfmjconverter/tiles/TileEnergyConverter.java|1139|1156|mjPassiveProvider|field|com.rfmjconverter.tiles.TileEnergyConverter|mjPassiveProvider|
+   @|com/rfmjconverter/tiles/TileEnergyConverter.java|1163|1179|MjBatteryWrapper|class|com.rfmjconverter.tiles.TileEnergyConverter.MjBatteryWrapper|false
+   @|com/rfmjconverter/tiles/TileEnergyConverter.java|1238|1250|hasConsumers|field|com.rfmjconverter.tiles.TileEnergyConverter|hasConsumers|
+   @|com/rfmjconverter/tiles/TileEnergyConverter.java|1277|1293|cacheTickCounter|field|com.rfmjconverter.tiles.TileEnergyConverter|cacheTickCounter|
+   Method Start: update()V
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|1307|1315|Override|class|java.lang.Override|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|1333|1339|update|method|net.minecraft.util.ITickable|update|()V
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|1357|1362|world|field|net.minecraft.tileentity.TileEntity|world
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|1363|1371|isRemote|field|net.minecraft.world.World|isRemote
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|1485|1501|cacheTickCounter|field|com.rfmjconverter.tiles.TileEnergyConverter|cacheTickCounter
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|1518|1534|cacheTickCounter|field|com.rfmjconverter.tiles.TileEnergyConverter|cacheTickCounter
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|1538|1560|CACHE_REFRESH_INTERVAL|field|com.rfmjconverter.tiles.TileEnergyConverter|CACHE_REFRESH_INTERVAL
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|1577|1593|cacheTickCounter|field|com.rfmjconverter.tiles.TileEnergyConverter|cacheTickCounter
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|1612|1631|updateConsumerCache|method|com.rfmjconverter.tiles.TileEnergyConverter|updateConsumerCache|()V
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|1742|1754|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|1762|1774|hasConsumers|field|com.rfmjconverter.tiles.TileEnergyConverter|hasConsumers
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|1791|1813|ticksSinceLastTransfer|field|com.rfmjconverter.tiles.TileEnergyConverter|ticksSinceLastTransfer
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|1915|1925|EnumFacing|class|net.minecraft.util.EnumFacing|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|1935|1945|EnumFacing|class|net.minecraft.util.EnumFacing|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|1946|1952|VALUES|field|net.minecraft.util.EnumFacing|VALUES
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|1977|1989|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2038|2048|TileEntity|class|net.minecraft.tileentity.TileEntity|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2054|2059|world|field|net.minecraft.tileentity.TileEntity|world
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2060|2073|getTileEntity|method|net.minecraft.world.IBlockAccess|getTileEntity|(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/tileentity/TileEntity;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2074|2077|pos|field|net.minecraft.tileentity.TileEntity|pos
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2078|2084|offset|method|net.minecraft.util.math.BlockPos|offset|(Lnet/minecraft/util/EnumFacing;)Lnet/minecraft/util/math/BlockPos;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2266|2279|hasCapability|method|net.minecraftforge.common.capabilities.ICapabilityProvider|hasCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Z
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2280|2285|MjAPI|class|buildcraft.api.mj.MjAPI|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2286|2298|CAP_RECEIVER|field|buildcraft.api.mj.MjAPI|CAP_RECEIVER
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2307|2318|getOpposite|method|net.minecraft.util.EnumFacing|getOpposite|()Lnet/minecraft/util/EnumFacing;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2350|2361|IMjReceiver|class|buildcraft.api.mj.IMjReceiver|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2376|2389|getCapability|method|net.minecraftforge.common.capabilities.ICapabilityProvider|getCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Ljava/lang/Object;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2390|2395|MjAPI|class|buildcraft.api.mj.MjAPI|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2396|2408|CAP_RECEIVER|field|buildcraft.api.mj.MjAPI|CAP_RECEIVER
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2417|2428|getOpposite|method|net.minecraft.util.EnumFacing|getOpposite|()Lnet/minecraft/util/EnumFacing;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2491|2501|canReceive|method|buildcraft.api.mj.IMjReceiver|canReceive|()Z
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2555|2567|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2638|2653|MJ_MICRO_PER_MJ|field|com.rfmjconverter.tiles.TileEnergyConverter|MJ_MICRO_PER_MJ
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2657|2671|RF_TO_MJ_RATIO|field|com.rfmjconverter.tiles.TileEnergyConverter|RF_TO_MJ_RATIO
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2722|2726|Math|class|java.lang.Math|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2727|2730|min|method|java.lang.Math|min|(JJ)J
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2756|2771|MJ_MICRO_PER_MJ|field|com.rfmjconverter.tiles.TileEnergyConverter|MJ_MICRO_PER_MJ
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|2939|2951|receivePower|method|buildcraft.api.mj.IMjReceiver|receivePower|(JZ)J
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|3202|3216|RF_TO_MJ_RATIO|field|com.rfmjconverter.tiles.TileEnergyConverter|RF_TO_MJ_RATIO
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|3220|3235|MJ_MICRO_PER_MJ|field|com.rfmjconverter.tiles.TileEnergyConverter|MJ_MICRO_PER_MJ
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|3274|3286|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|3296|3300|Math|class|java.lang.Math|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|3301|3304|min|method|java.lang.Math|min|(JJ)J
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|3313|3325|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|3365|3376|totalMjSent|field|com.rfmjconverter.tiles.TileEnergyConverter|totalMjSent
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|3425|3447|ticksSinceLastTransfer|field|com.rfmjconverter.tiles.TileEnergyConverter|ticksSinceLastTransfer
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|3490|3499|markDirty|method|net.minecraft.tileentity.TileEntity|markDirty|()V
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|3779|3792|hasCapability|method|net.minecraftforge.common.capabilities.ICapabilityProvider|hasCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Z
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|3793|3798|MjAPI|class|buildcraft.api.mj.MjAPI|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|3799|3820|CAP_REDSTONE_RECEIVER|field|buildcraft.api.mj.MjAPI|CAP_REDSTONE_RECEIVER
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|3829|3840|getOpposite|method|net.minecraft.util.EnumFacing|getOpposite|()Lnet/minecraft/util/EnumFacing;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|3872|3891|IMjRedstoneReceiver|class|buildcraft.api.mj.IMjRedstoneReceiver|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|3914|3927|getCapability|method|net.minecraftforge.common.capabilities.ICapabilityProvider|getCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Ljava/lang/Object;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|3928|3933|MjAPI|class|buildcraft.api.mj.MjAPI|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|3934|3955|CAP_REDSTONE_RECEIVER|field|buildcraft.api.mj.MjAPI|CAP_REDSTONE_RECEIVER
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|3964|3975|getOpposite|method|net.minecraft.util.EnumFacing|getOpposite|()Lnet/minecraft/util/EnumFacing;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|4054|4064|canReceive|method|buildcraft.api.mj.IMjReceiver|canReceive|()Z
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|4118|4130|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|4201|4216|MJ_MICRO_PER_MJ|field|com.rfmjconverter.tiles.TileEnergyConverter|MJ_MICRO_PER_MJ
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|4220|4234|RF_TO_MJ_RATIO|field|com.rfmjconverter.tiles.TileEnergyConverter|RF_TO_MJ_RATIO
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|4285|4289|Math|class|java.lang.Math|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|4290|4293|min|method|java.lang.Math|min|(JJ)J
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|4319|4334|MJ_MICRO_PER_MJ|field|com.rfmjconverter.tiles.TileEnergyConverter|MJ_MICRO_PER_MJ
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|4491|4503|receivePower|method|buildcraft.api.mj.IMjReceiver|receivePower|(JZ)J
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|4754|4768|RF_TO_MJ_RATIO|field|com.rfmjconverter.tiles.TileEnergyConverter|RF_TO_MJ_RATIO
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|4772|4787|MJ_MICRO_PER_MJ|field|com.rfmjconverter.tiles.TileEnergyConverter|MJ_MICRO_PER_MJ
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|4826|4838|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|4848|4852|Math|class|java.lang.Math|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|4853|4856|min|method|java.lang.Math|min|(JJ)J
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|4865|4877|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|4917|4928|totalMjSent|field|com.rfmjconverter.tiles.TileEnergyConverter|totalMjSent
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|4977|4999|ticksSinceLastTransfer|field|com.rfmjconverter.tiles.TileEnergyConverter|ticksSinceLastTransfer
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5042|5051|markDirty|method|net.minecraft.tileentity.TileEntity|markDirty|()V
+   Method End: update()V
+   Method Start: receiveEnergy(Lnet/minecraft/util/EnumFacing;IZ)I
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5320|5324|from|param|com.rfmjconverter.tiles.TileEnergyConverter|receiveEnergy|(Lnet/minecraft/util/EnumFacing;IZ)I|from|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5330|5340|maxReceive|param|com.rfmjconverter.tiles.TileEnergyConverter|receiveEnergy|(Lnet/minecraft/util/EnumFacing;IZ)I|maxReceive|1
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5350|5358|simulate|param|com.rfmjconverter.tiles.TileEnergyConverter|receiveEnergy|(Lnet/minecraft/util/EnumFacing;IZ)I|simulate|2
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5270|5278|Override|class|java.lang.Override|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5295|5308|receiveEnergy|method|cofh.redstoneflux.api.IEnergyReceiver|receiveEnergy|(Lnet/minecraft/util/EnumFacing;IZ)I
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5309|5319|EnumFacing|class|net.minecraft.util.EnumFacing|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5421|5433|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5437|5451|MAX_RF_STORAGE|field|com.rfmjconverter.tiles.TileEnergyConverter|MAX_RF_STORAGE
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5529|5533|Math|class|java.lang.Math|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5534|5537|min|method|java.lang.Math|min|(II)I
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5538|5552|MAX_RF_STORAGE|field|com.rfmjconverter.tiles.TileEnergyConverter|MAX_RF_STORAGE
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5555|5567|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5569|5573|Math|class|java.lang.Math|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5574|5577|min|method|java.lang.Math|min|(II)I
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5578|5588|maxReceive|param|com.rfmjconverter.tiles.TileEnergyConverter|receiveEnergy|(Lnet/minecraft/util/EnumFacing;IZ)I|maxReceive|1
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5590|5602|MAX_RF_INPUT|field|com.rfmjconverter.tiles.TileEnergyConverter|MAX_RF_INPUT
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5620|5628|simulate|param|com.rfmjconverter.tiles.TileEnergyConverter|receiveEnergy|(Lnet/minecraft/util/EnumFacing;IZ)I|simulate|2
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5667|5679|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5712|5721|markDirty|method|net.minecraft.tileentity.TileEntity|markDirty|()V
+   Method End: receiveEnergy(Lnet/minecraft/util/EnumFacing;IZ)I
+   Method Start: getEnergyStored(Lnet/minecraft/util/EnumFacing;)I
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5835|5839|from|param|com.rfmjconverter.tiles.TileEnergyConverter|getEnergyStored|(Lnet/minecraft/util/EnumFacing;)I|from|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5783|5791|Override|class|java.lang.Override|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5808|5823|getEnergyStored|method|cofh.redstoneflux.api.IEnergyHandler|getEnergyStored|(Lnet/minecraft/util/EnumFacing;)I
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5824|5834|EnumFacing|class|net.minecraft.util.EnumFacing|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5859|5871|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+   Method End: getEnergyStored(Lnet/minecraft/util/EnumFacing;)I
+   Method Start: getMaxEnergyStored(Lnet/minecraft/util/EnumFacing;)I
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5943|5947|from|param|com.rfmjconverter.tiles.TileEnergyConverter|getMaxEnergyStored|(Lnet/minecraft/util/EnumFacing;)I|from|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5888|5896|Override|class|java.lang.Override|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5913|5931|getMaxEnergyStored|method|cofh.redstoneflux.api.IEnergyHandler|getMaxEnergyStored|(Lnet/minecraft/util/EnumFacing;)I
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5932|5942|EnumFacing|class|net.minecraft.util.EnumFacing|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5967|5981|MAX_RF_STORAGE|field|com.rfmjconverter.tiles.TileEnergyConverter|MAX_RF_STORAGE
+   Method End: getMaxEnergyStored(Lnet/minecraft/util/EnumFacing;)I
+   Method Start: canConnectEnergy(Lnet/minecraft/util/EnumFacing;)Z
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6055|6059|from|param|com.rfmjconverter.tiles.TileEnergyConverter|canConnectEnergy|(Lnet/minecraft/util/EnumFacing;)Z|from|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|5998|6006|Override|class|java.lang.Override|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6027|6043|canConnectEnergy|method|cofh.redstoneflux.api.IEnergyConnection|canConnectEnergy|(Lnet/minecraft/util/EnumFacing;)Z
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6044|6054|EnumFacing|class|net.minecraft.util.EnumFacing|false
+   Method End: canConnectEnergy(Lnet/minecraft/util/EnumFacing;)Z
+   Method Start: getEnergyStored()I
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6133|6148|getEnergyStored|method|com.rfmjconverter.tiles.TileEnergyConverter|getEnergyStored|()I
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6169|6181|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+   Method End: getEnergyStored()I
+   Method Start: getMaxEnergyStored()I
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6208|6226|getMaxEnergyStored|method|com.rfmjconverter.tiles.TileEnergyConverter|getMaxEnergyStored|()I
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6247|6261|MAX_RF_STORAGE|field|com.rfmjconverter.tiles.TileEnergyConverter|MAX_RF_STORAGE
+   Method End: getMaxEnergyStored()I
+   Method Start: getTotalMjSent()J
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6293|6307|getTotalMjSent|method|com.rfmjconverter.tiles.TileEnergyConverter|getTotalMjSent|()J
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6328|6339|totalMjSent|field|com.rfmjconverter.tiles.TileEnergyConverter|totalMjSent
+   Method End: getTotalMjSent()J
+   Method Start: updateConsumerCache()V
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6423|6442|updateConsumerCache|method|com.rfmjconverter.tiles.TileEnergyConverter|updateConsumerCache|()V
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6456|6468|hasConsumers|field|com.rfmjconverter.tiles.TileEnergyConverter|hasConsumers
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6502|6512|EnumFacing|class|net.minecraft.util.EnumFacing|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6522|6532|EnumFacing|class|net.minecraft.util.EnumFacing|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6533|6539|VALUES|field|net.minecraft.util.EnumFacing|VALUES
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6556|6566|TileEntity|class|net.minecraft.tileentity.TileEntity|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6572|6577|world|field|net.minecraft.tileentity.TileEntity|world
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6578|6591|getTileEntity|method|net.minecraft.world.IBlockAccess|getTileEntity|(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/tileentity/TileEntity;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6592|6595|pos|field|net.minecraft.tileentity.TileEntity|pos
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6596|6602|offset|method|net.minecraft.util.math.BlockPos|offset|(Lnet/minecraft/util/EnumFacing;)Lnet/minecraft/util/math/BlockPos;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6725|6738|hasCapability|method|net.minecraftforge.common.capabilities.ICapabilityProvider|hasCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Z
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6739|6744|MjAPI|class|buildcraft.api.mj.MjAPI|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6745|6757|CAP_RECEIVER|field|buildcraft.api.mj.MjAPI|CAP_RECEIVER
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6766|6777|getOpposite|method|net.minecraft.util.EnumFacing|getOpposite|()Lnet/minecraft/util/EnumFacing;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6805|6816|IMjReceiver|class|buildcraft.api.mj.IMjReceiver|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6831|6844|getCapability|method|net.minecraftforge.common.capabilities.ICapabilityProvider|getCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Ljava/lang/Object;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6845|6850|MjAPI|class|buildcraft.api.mj.MjAPI|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6851|6863|CAP_RECEIVER|field|buildcraft.api.mj.MjAPI|CAP_RECEIVER
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6872|6883|getOpposite|method|net.minecraft.util.EnumFacing|getOpposite|()Lnet/minecraft/util/EnumFacing;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6942|6952|canConnect|method|buildcraft.api.mj.IMjConnector|canConnect|(Lbuildcraft/api/mj/IMjConnector;)Z
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|6953|6970|mjPassiveProvider|field|com.rfmjconverter.tiles.TileEnergyConverter|mjPassiveProvider
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7000|7012|hasConsumers|field|com.rfmjconverter.tiles.TileEnergyConverter|hasConsumers
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7198|7211|hasCapability|method|net.minecraftforge.common.capabilities.ICapabilityProvider|hasCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Z
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7212|7217|MjAPI|class|buildcraft.api.mj.MjAPI|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7218|7239|CAP_REDSTONE_RECEIVER|field|buildcraft.api.mj.MjAPI|CAP_REDSTONE_RECEIVER
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7248|7259|getOpposite|method|net.minecraft.util.EnumFacing|getOpposite|()Lnet/minecraft/util/EnumFacing;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7287|7306|IMjRedstoneReceiver|class|buildcraft.api.mj.IMjRedstoneReceiver|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7321|7334|getCapability|method|net.minecraftforge.common.capabilities.ICapabilityProvider|getCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Ljava/lang/Object;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7335|7340|MjAPI|class|buildcraft.api.mj.MjAPI|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7341|7362|CAP_REDSTONE_RECEIVER|field|buildcraft.api.mj.MjAPI|CAP_REDSTONE_RECEIVER
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7371|7382|getOpposite|method|net.minecraft.util.EnumFacing|getOpposite|()Lnet/minecraft/util/EnumFacing;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7441|7451|canConnect|method|buildcraft.api.mj.IMjConnector|canConnect|(Lbuildcraft/api/mj/IMjConnector;)Z
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7452|7469|mjPassiveProvider|field|com.rfmjconverter.tiles.TileEnergyConverter|mjPassiveProvider
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7499|7511|hasConsumers|field|com.rfmjconverter.tiles.TileEnergyConverter|hasConsumers
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7699|7712|hasCapability|method|net.minecraftforge.common.capabilities.ICapabilityProvider|hasCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Z
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7713|7718|MjAPI|class|buildcraft.api.mj.MjAPI|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7719|7732|CAP_CONNECTOR|field|buildcraft.api.mj.MjAPI|CAP_CONNECTOR
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7741|7752|getOpposite|method|net.minecraft.util.EnumFacing|getOpposite|()Lnet/minecraft/util/EnumFacing;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7780|7792|IMjConnector|class|buildcraft.api.mj.IMjConnector|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7808|7821|getCapability|method|net.minecraftforge.common.capabilities.ICapabilityProvider|getCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Ljava/lang/Object;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7822|7827|MjAPI|class|buildcraft.api.mj.MjAPI|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7828|7841|CAP_CONNECTOR|field|buildcraft.api.mj.MjAPI|CAP_CONNECTOR
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7850|7861|getOpposite|method|net.minecraft.util.EnumFacing|getOpposite|()Lnet/minecraft/util/EnumFacing;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7922|7932|canConnect|method|buildcraft.api.mj.IMjConnector|canConnect|(Lbuildcraft/api/mj/IMjConnector;)Z
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7933|7950|mjPassiveProvider|field|com.rfmjconverter.tiles.TileEnergyConverter|mjPassiveProvider
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|7980|7992|hasConsumers|field|com.rfmjconverter.tiles.TileEnergyConverter|hasConsumers
+   Method End: updateConsumerCache()V
+   Method Start: writeToNBT(Lnet/minecraft/nbt/NBTTagCompound;)Lnet/minecraft/nbt/NBTTagCompound;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8203|8211|compound|param|com.rfmjconverter.tiles.TileEnergyConverter|writeToNBT|(Lnet/minecraft/nbt/NBTTagCompound;)Lnet/minecraft/nbt/NBTTagCompound;|compound|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8141|8149|Override|class|java.lang.Override|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8162|8176|NBTTagCompound|class|net.minecraft.nbt.NBTTagCompound|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8177|8187|writeToNBT|method|net.minecraft.tileentity.TileEntity|writeToNBT|(Lnet/minecraft/nbt/NBTTagCompound;)Lnet/minecraft/nbt/NBTTagCompound;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8188|8202|NBTTagCompound|class|net.minecraft.nbt.NBTTagCompound|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8230|8240|writeToNBT|method|net.minecraft.tileentity.TileEntity|writeToNBT|(Lnet/minecraft/nbt/NBTTagCompound;)Lnet/minecraft/nbt/NBTTagCompound;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8241|8249|compound|param|com.rfmjconverter.tiles.TileEnergyConverter|writeToNBT|(Lnet/minecraft/nbt/NBTTagCompound;)Lnet/minecraft/nbt/NBTTagCompound;|compound|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8261|8269|compound|param|com.rfmjconverter.tiles.TileEnergyConverter|writeToNBT|(Lnet/minecraft/nbt/NBTTagCompound;)Lnet/minecraft/nbt/NBTTagCompound;|compound|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8270|8280|setInteger|method|net.minecraft.nbt.NBTTagCompound|setInteger|(Ljava/lang/String;I)V
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8291|8303|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8315|8323|compound|param|com.rfmjconverter.tiles.TileEnergyConverter|writeToNBT|(Lnet/minecraft/nbt/NBTTagCompound;)Lnet/minecraft/nbt/NBTTagCompound;|compound|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8324|8331|setLong|method|net.minecraft.nbt.NBTTagCompound|setLong|(Ljava/lang/String;J)V
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8347|8358|totalMjSent|field|com.rfmjconverter.tiles.TileEnergyConverter|totalMjSent
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8370|8378|compound|param|com.rfmjconverter.tiles.TileEnergyConverter|writeToNBT|(Lnet/minecraft/nbt/NBTTagCompound;)Lnet/minecraft/nbt/NBTTagCompound;|compound|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8379|8389|setBoolean|method|net.minecraft.nbt.NBTTagCompound|setBoolean|(Ljava/lang/String;Z)V
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8406|8418|hasConsumers|field|com.rfmjconverter.tiles.TileEnergyConverter|hasConsumers
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8437|8445|compound|param|com.rfmjconverter.tiles.TileEnergyConverter|writeToNBT|(Lnet/minecraft/nbt/NBTTagCompound;)Lnet/minecraft/nbt/NBTTagCompound;|compound|0
+   Method End: writeToNBT(Lnet/minecraft/nbt/NBTTagCompound;)Lnet/minecraft/nbt/NBTTagCompound;
+   Method Start: readFromNBT(Lnet/minecraft/nbt/NBTTagCompound;)V
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8515|8523|compound|param|com.rfmjconverter.tiles.TileEnergyConverter|readFromNBT|(Lnet/minecraft/nbt/NBTTagCompound;)V|compound|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8462|8470|Override|class|java.lang.Override|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8488|8499|readFromNBT|method|net.minecraft.tileentity.TileEntity|readFromNBT|(Lnet/minecraft/nbt/NBTTagCompound;)V
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8500|8514|NBTTagCompound|class|net.minecraft.nbt.NBTTagCompound|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8542|8553|readFromNBT|method|net.minecraft.tileentity.TileEntity|readFromNBT|(Lnet/minecraft/nbt/NBTTagCompound;)V
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8554|8562|compound|param|com.rfmjconverter.tiles.TileEnergyConverter|readFromNBT|(Lnet/minecraft/nbt/NBTTagCompound;)V|compound|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8574|8586|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8589|8597|compound|param|com.rfmjconverter.tiles.TileEnergyConverter|readFromNBT|(Lnet/minecraft/nbt/NBTTagCompound;)V|compound|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8598|8608|getInteger|method|net.minecraft.nbt.NBTTagCompound|getInteger|(Ljava/lang/String;)I
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8629|8640|totalMjSent|field|com.rfmjconverter.tiles.TileEnergyConverter|totalMjSent
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8643|8651|compound|param|com.rfmjconverter.tiles.TileEnergyConverter|readFromNBT|(Lnet/minecraft/nbt/NBTTagCompound;)V|compound|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8652|8659|getLong|method|net.minecraft.nbt.NBTTagCompound|getLong|(Ljava/lang/String;)J
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8685|8697|hasConsumers|field|com.rfmjconverter.tiles.TileEnergyConverter|hasConsumers
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8700|8708|compound|param|com.rfmjconverter.tiles.TileEnergyConverter|readFromNBT|(Lnet/minecraft/nbt/NBTTagCompound;)V|compound|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8709|8719|getBoolean|method|net.minecraft.nbt.NBTTagCompound|getBoolean|(Ljava/lang/String;)Z
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8802|8818|cacheTickCounter|field|com.rfmjconverter.tiles.TileEnergyConverter|cacheTickCounter
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8821|8843|CACHE_REFRESH_INTERVAL|field|com.rfmjconverter.tiles.TileEnergyConverter|CACHE_REFRESH_INTERVAL
+   Method End: readFromNBT(Lnet/minecraft/nbt/NBTTagCompound;)V
+   Method Start: hasCapability(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Z
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8944|8954|capability|param|com.rfmjconverter.tiles.TileEnergyConverter|hasCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Z|capability|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8967|8973|facing|param|com.rfmjconverter.tiles.TileEnergyConverter|hasCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Z|facing|1
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8887|8895|Override|class|java.lang.Override|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8916|8929|hasCapability|method|net.minecraftforge.common.capabilities.ICapabilityProvider|hasCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Z
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8930|8940|Capability|class|net.minecraftforge.common.capabilities.Capability|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8956|8966|EnumFacing|class|net.minecraft.util.EnumFacing|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|8990|9000|capability|param|com.rfmjconverter.tiles.TileEnergyConverter|hasCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Z|capability|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9004|9009|MjAPI|class|buildcraft.api.mj.MjAPI|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9010|9023|CAP_CONNECTOR|field|buildcraft.api.mj.MjAPI|CAP_CONNECTOR
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9027|9037|capability|param|com.rfmjconverter.tiles.TileEnergyConverter|hasCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Z|capability|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9041|9046|MjAPI|class|buildcraft.api.mj.MjAPI|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9047|9067|CAP_PASSIVE_PROVIDER|field|buildcraft.api.mj.MjAPI|CAP_PASSIVE_PROVIDER
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9130|9143|hasCapability|method|net.minecraftforge.common.capabilities.ICapabilityProvider|hasCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Z
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9144|9154|capability|param|com.rfmjconverter.tiles.TileEnergyConverter|hasCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Z|capability|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9156|9162|facing|param|com.rfmjconverter.tiles.TileEnergyConverter|hasCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Z|facing|1
+   Method End: hasCapability(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Z
+   Method Start: getCapability(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Ljava/lang/Object;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9271|9281|capability|param|com.rfmjconverter.tiles.TileEnergyConverter|getCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Ljava/lang/Object;|capability|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9294|9300|facing|param|com.rfmjconverter.tiles.TileEnergyConverter|getCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Ljava/lang/Object;|facing|1
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9180|9188|Override|class|java.lang.Override|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9195|9211|SuppressWarnings|class|java.lang.SuppressWarnings|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9243|9256|getCapability|method|net.minecraftforge.common.capabilities.ICapabilityProvider|getCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Ljava/lang/Object;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9257|9267|Capability|class|net.minecraftforge.common.capabilities.Capability|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9283|9293|EnumFacing|class|net.minecraft.util.EnumFacing|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9317|9327|capability|param|com.rfmjconverter.tiles.TileEnergyConverter|getCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Ljava/lang/Object;|capability|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9331|9336|MjAPI|class|buildcraft.api.mj.MjAPI|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9337|9350|CAP_CONNECTOR|field|buildcraft.api.mj.MjAPI|CAP_CONNECTOR
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9354|9364|capability|param|com.rfmjconverter.tiles.TileEnergyConverter|getCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Ljava/lang/Object;|capability|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9368|9373|MjAPI|class|buildcraft.api.mj.MjAPI|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9374|9394|CAP_PASSIVE_PROVIDER|field|buildcraft.api.mj.MjAPI|CAP_PASSIVE_PROVIDER
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9422|9439|mjPassiveProvider|field|com.rfmjconverter.tiles.TileEnergyConverter|mjPassiveProvider
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9474|9487|getCapability|method|net.minecraftforge.common.capabilities.ICapabilityProvider|getCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Ljava/lang/Object;
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9488|9498|capability|param|com.rfmjconverter.tiles.TileEnergyConverter|getCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Ljava/lang/Object;|capability|0
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9500|9506|facing|param|com.rfmjconverter.tiles.TileEnergyConverter|getCapability|(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Ljava/lang/Object;|facing|1
+   Method End: getCapability(Lnet/minecraftforge/common/capabilities/Capability;Lnet/minecraft/util/EnumFacing;)Ljava/lang/Object;
+   Class Start: com.rfmjconverter.tiles.TileEnergyConverter.MjBatteryWrapper
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9619|9635|MjBatteryWrapper|class|com.rfmjconverter.tiles.TileEnergyConverter.MjBatteryWrapper|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9647|9659|IMjConnector|class|buildcraft.api.mj.IMjConnector|false
+      @|com/rfmjconverter/tiles/TileEnergyConverter.java|9661|9679|IMjPassiveProvider|class|buildcraft.api.mj.IMjPassiveProvider|false
+      Method Start: canConnect(Lbuildcraft/api/mj/IMjConnector;)Z
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|9759|9764|other|param|com.rfmjconverter.tiles.TileEnergyConverter.MjBatteryWrapper|canConnect|(Lbuildcraft/api/mj/IMjConnector;)Z|other|0
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|9702|9710|Override|class|java.lang.Override|false
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|9735|9745|canConnect|method|buildcraft.api.mj.IMjConnector|canConnect|(Lbuildcraft/api/mj/IMjConnector;)Z
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|9746|9758|IMjConnector|class|buildcraft.api.mj.IMjConnector|false
+      Method End: canConnect(Lbuildcraft/api/mj/IMjConnector;)Z
+      Method Start: extractPower(JZ)J
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|9873|9884|microJoules|param|com.rfmjconverter.tiles.TileEnergyConverter.MjBatteryWrapper|extractPower|(JZ)J|microJoules|0
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|9894|9902|simulate|param|com.rfmjconverter.tiles.TileEnergyConverter.MjBatteryWrapper|extractPower|(JZ)J|simulate|1
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|9825|9833|Override|class|java.lang.Override|false
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|9855|9867|extractPower|method|buildcraft.api.mj.IMjPassiveProvider|extractPower|(JZ)J
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|9979|9991|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|10000|10011|microJoules|param|com.rfmjconverter.tiles.TileEnergyConverter.MjBatteryWrapper|extractPower|(JZ)J|microJoules|0
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|10157|10168|microJoules|param|com.rfmjconverter.tiles.TileEnergyConverter.MjBatteryWrapper|extractPower|(JZ)J|microJoules|0
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|10171|10186|MJ_MICRO_PER_MJ|field|com.rfmjconverter.tiles.TileEnergyConverter|MJ_MICRO_PER_MJ
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|10256|10270|RF_TO_MJ_RATIO|field|com.rfmjconverter.tiles.TileEnergyConverter|RF_TO_MJ_RATIO
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|10318|10330|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|10364|10368|Math|class|java.lang.Math|false
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|10369|10372|min|method|java.lang.Math|min|(JJ)J
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|10469|10477|simulate|param|com.rfmjconverter.tiles.TileEnergyConverter.MjBatteryWrapper|extractPower|(JZ)J|simulate|1
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|10502|10514|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|10591|10605|RF_TO_MJ_RATIO|field|com.rfmjconverter.tiles.TileEnergyConverter|RF_TO_MJ_RATIO
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|10642|10653|totalMjSent|field|com.rfmjconverter.tiles.TileEnergyConverter|totalMjSent
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|10671|10686|MJ_MICRO_PER_MJ|field|com.rfmjconverter.tiles.TileEnergyConverter|MJ_MICRO_PER_MJ
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|10724|10746|ticksSinceLastTransfer|field|com.rfmjconverter.tiles.TileEnergyConverter|ticksSinceLastTransfer
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|10773|10782|markDirty|method|net.minecraft.tileentity.TileEntity|markDirty|()V
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|10913|10927|RF_TO_MJ_RATIO|field|com.rfmjconverter.tiles.TileEnergyConverter|RF_TO_MJ_RATIO
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|10931|10946|MJ_MICRO_PER_MJ|field|com.rfmjconverter.tiles.TileEnergyConverter|MJ_MICRO_PER_MJ
+      Method End: extractPower(JZ)J
+      Method Start: canExtract()Z
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|11050|11058|Override|class|java.lang.Override|false
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|11083|11093|canExtract|method|buildcraft.api.mj.IMjPassiveProvider|canExtract|()Z
+         @|com/rfmjconverter/tiles/TileEnergyConverter.java|11118|11130|energyStored|field|com.rfmjconverter.tiles.TileEnergyConverter|energyStored
+      Method End: canExtract()Z
+   Class End  : com.rfmjconverter.tiles.TileEnergyConverter.MjBatteryWrapper
+Class End  : com.rfmjconverter.tiles.TileEnergyConverter
+endProcessing "com/rfmjconverter/tiles/TileEnergyConverter.java"
+

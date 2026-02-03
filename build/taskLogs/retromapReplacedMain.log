@@ -1,0 +1,160 @@
+Processing 12 files
+Start Processing: buildcraft/api/mj/IMjConnector.java
+End  Processing: buildcraft/api/mj/IMjConnector.java
+
+Start Processing: buildcraft/api/mj/IMjPassiveProvider.java
+End  Processing: buildcraft/api/mj/IMjPassiveProvider.java
+
+Start Processing: buildcraft/api/mj/IMjReceiver.java
+End  Processing: buildcraft/api/mj/IMjReceiver.java
+
+Start Processing: buildcraft/api/mj/IMjRedstoneReceiver.java
+End  Processing: buildcraft/api/mj/IMjRedstoneReceiver.java
+
+Start Processing: buildcraft/api/mj/MjAPI.java
+Import: net.minecraft.util.EnumFacing
+Import: net.minecraftforge.common.capabilities.Capability
+Import: net.minecraftforge.common.capabilities.CapabilityInject
+End  Processing: buildcraft/api/mj/MjAPI.java
+
+Start Processing: com/rfmjconverter/RFMJConverter.java
+New Key: class net/minecraftforge/fml/common/Mod
+New Key: class net/minecraftforge/fml/common/Mod
+New Key: class net/minecraftforge/fml/common/Mod
+New Key: class net/minecraftforge/fml/common/Mod
+Import: com.rfmjconverter.blocks.ModBlocks
+Import: com.rfmjconverter.proxy.CommonProxy
+Import: net.minecraftforge.fml.common.Mod
+Import: net.minecraftforge.fml.common.SidedProxy
+Import: net.minecraftforge.fml.common.event.FMLInitializationEvent
+Import: net.minecraftforge.fml.common.event.FMLPostInitializationEvent
+Import: net.minecraftforge.fml.common.event.FMLPreInitializationEvent
+Import: org.apache.logging.log4j.Logger
+End  Processing: com/rfmjconverter/RFMJConverter.java
+
+Start Processing: com/rfmjconverter/blocks/BlockEnergyConverter.java
+FOUND CONSTR method com/rfmjconverter/blocks/BlockEnergyConverter/BlockEnergyConverter ()V com/rfmjconverter/blocks/BlockEnergyConverter
+Rename field net/minecraft/block/material/Material/IRON[1057,1061]::IRON->field_151573_f
+Rename method net/minecraft/block/Block/setTranslationKey (Ljava/lang/String;)Lnet/minecraft/block/Block;[1083,1100]::setTranslationKey->func_149663_c
+Rename method net/minecraft/block/Block/setCreativeTab (Lnet/minecraft/creativetab/CreativeTabs;)Lnet/minecraft/block/Block;[1196,1210]::setCreativeTab->func_149647_a
+Rename field net/minecraft/creativetab/CreativeTabs/REDSTONE[1249,1257]::REDSTONE->field_78028_d
+Rename method net/minecraft/block/Block/setHardness (F)Lnet/minecraft/block/Block;[1274,1285]::setHardness->func_149711_c
+Rename method net/minecraft/block/Block/setResistance (F)Lnet/minecraft/block/Block;[1304,1317]::setResistance->func_149752_b
+Rename method net/minecraft/block/ITileEntityProvider/createNewTileEntity (Lnet/minecraft/world/World;I)Lnet/minecraft/tileentity/TileEntity;[1413,1432]::createNewTileEntity->func_149915_a
+Rename method net/minecraft/block/Block/onBlockActivated (Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/util/EnumHand;Lnet/minecraft/util/EnumFacing;FFF)Z[1541,1557]::onBlockActivated->func_180639_a
+Rename field net/minecraft/world/World/isRemote[1756,1764]::isRemote->field_72995_K
+Rename method net/minecraft/world/IBlockAccess/getTileEntity (Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/tileentity/TileEntity;[1810,1823]::getTileEntity->func_175625_s
+Rename method net/minecraft/command/ICommandSender/sendMessage (Lnet/minecraft/util/text/ITextComponent;)V[1985,1996]::sendMessage->func_145747_a
+Rename method net/minecraft/command/ICommandSender/sendMessage (Lnet/minecraft/util/text/ITextComponent;)V[2092,2103]::sendMessage->func_145747_a
+Rename method net/minecraft/command/ICommandSender/sendMessage (Lnet/minecraft/util/text/ITextComponent;)V[2319,2330]::sendMessage->func_145747_a
+Rename method net/minecraft/command/ICommandSender/sendMessage (Lnet/minecraft/util/text/ITextComponent;)V[2485,2496]::sendMessage->func_145747_a
+Rename method net/minecraft/world/IBlockAccess/getTileEntity (Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/tileentity/TileEntity;[2664,2677]::getTileEntity->func_175625_s
+Rename method net/minecraft/util/math/BlockPos/offset (Lnet/minecraft/util/EnumFacing;)Lnet/minecraft/util/math/BlockPos;[2682,2688]::offset->func_177972_a
+Rename method net/minecraft/util/EnumFacing/getOpposite ()Lnet/minecraft/util/EnumFacing;[2947,2958]::getOpposite->func_176734_d
+Rename method net/minecraft/util/EnumFacing/getOpposite ()Lnet/minecraft/util/EnumFacing;[3088,3099]::getOpposite->func_176734_d
+Rename method net/minecraft/command/ICommandSender/sendMessage (Lnet/minecraft/util/text/ITextComponent;)V[3238,3249]::sendMessage->func_145747_a
+Rename method net/minecraft/util/IStringSerializable/getName ()Ljava/lang/String;[3341,3348]::getName->func_176610_l
+Rename method net/minecraft/command/ICommandSender/sendMessage (Lnet/minecraft/util/text/ITextComponent;)V[3490,3501]::sendMessage->func_145747_a
+Rename method net/minecraft/item/Item/getItemFromBlock (Lnet/minecraft/block/Block;)Lnet/minecraft/item/Item;[3827,3843]::getItemFromBlock->func_150898_a
+Import: com.rfmjconverter.RFMJConverter
+Import: com.rfmjconverter.tiles.TileEnergyConverter
+Import: net.minecraft.block.Block
+Import: net.minecraft.block.ITileEntityProvider
+Import: net.minecraft.block.material.Material
+Import: net.minecraft.block.state.IBlockState
+Import: net.minecraft.client.renderer.block.model.ModelResourceLocation
+Import: net.minecraft.entity.player.EntityPlayer
+Import: net.minecraft.item.Item
+Import: net.minecraft.item.ItemBlock
+Import: net.minecraft.tileentity.TileEntity
+Import: net.minecraft.util.EnumFacing
+Import: net.minecraft.util.EnumHand
+Import: net.minecraft.util.math.BlockPos
+Import: net.minecraft.util.text.TextComponentString
+Import: net.minecraft.world.World
+Import: net.minecraftforge.client.model.ModelLoader
+Import: net.minecraftforge.fml.relauncher.Side
+Import: net.minecraftforge.fml.relauncher.SideOnly
+End  Processing: com/rfmjconverter/blocks/BlockEnergyConverter.java
+
+Start Processing: com/rfmjconverter/blocks/ModBlocks.java
+New Key: class net/minecraftforge/fml/common/Mod
+New Key: class net/minecraftforge/event/RegistryEvent
+New Key: class net/minecraftforge/event/RegistryEvent
+Import: com.rfmjconverter.tiles.TileEnergyConverter
+Import: net.minecraft.block.Block
+Import: net.minecraft.item.Item
+Import: net.minecraft.item.ItemBlock
+Import: net.minecraftforge.event.RegistryEvent
+Import: net.minecraftforge.fml.common.Mod
+Import: net.minecraftforge.fml.common.eventhandler.SubscribeEvent
+Import: net.minecraftforge.fml.common.registry.GameRegistry
+Import: net.minecraftforge.fml.relauncher.Side
+Import: net.minecraftforge.fml.relauncher.SideOnly
+End  Processing: com/rfmjconverter/blocks/ModBlocks.java
+
+Start Processing: com/rfmjconverter/proxy/ClientProxy.java
+Import: com.rfmjconverter.blocks.ModBlocks
+Import: net.minecraftforge.fml.common.event.FMLPreInitializationEvent
+End  Processing: com/rfmjconverter/proxy/ClientProxy.java
+
+Start Processing: com/rfmjconverter/proxy/CommonProxy.java
+Import: net.minecraftforge.fml.common.event.FMLInitializationEvent
+Import: net.minecraftforge.fml.common.event.FMLPostInitializationEvent
+Import: net.minecraftforge.fml.common.event.FMLPreInitializationEvent
+End  Processing: com/rfmjconverter/proxy/CommonProxy.java
+
+Start Processing: com/rfmjconverter/proxy/ServerProxy.java
+End  Processing: com/rfmjconverter/proxy/ServerProxy.java
+
+Start Processing: com/rfmjconverter/tiles/TileEnergyConverter.java
+Rename method net/minecraft/util/ITickable/update ()V[1333,1339]::update->func_73660_a
+Rename field net/minecraft/tileentity/TileEntity/world[1363,1368]::world->field_145850_b
+Rename field net/minecraft/world/World/isRemote[1378,1386]::isRemote->field_72995_K
+Rename field net/minecraft/util/EnumFacing/VALUES[1966,1972]::VALUES->field_82609_l
+Rename field net/minecraft/tileentity/TileEntity/world[2081,2086]::world->field_145850_b
+Rename method net/minecraft/world/IBlockAccess/getTileEntity (Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/tileentity/TileEntity;[2096,2109]::getTileEntity->func_175625_s
+Rename field net/minecraft/tileentity/TileEntity/pos[2110,2113]::pos->field_174879_c
+Rename method net/minecraft/util/math/BlockPos/offset (Lnet/minecraft/util/EnumFacing;)Lnet/minecraft/util/math/BlockPos;[2125,2131]::offset->func_177972_a
+Rename method net/minecraft/util/EnumFacing/getOpposite ()Lnet/minecraft/util/EnumFacing;[2361,2372]::getOpposite->func_176734_d
+Rename method net/minecraft/util/EnumFacing/getOpposite ()Lnet/minecraft/util/EnumFacing;[2473,2484]::getOpposite->func_176734_d
+Rename method net/minecraft/tileentity/TileEntity/markDirty ()V[3548,3557]::markDirty->func_70296_d
+Rename method net/minecraft/util/EnumFacing/getOpposite ()Lnet/minecraft/util/EnumFacing;[3890,3901]::getOpposite->func_176734_d
+Rename method net/minecraft/util/EnumFacing/getOpposite ()Lnet/minecraft/util/EnumFacing;[4027,4038]::getOpposite->func_176734_d
+Rename method net/minecraft/tileentity/TileEntity/markDirty ()V[5107,5116]::markDirty->func_70296_d
+Rename method net/minecraft/tileentity/TileEntity/markDirty ()V[5780,5789]::markDirty->func_70296_d
+Rename field net/minecraft/util/EnumFacing/VALUES[6604,6610]::VALUES->field_82609_l
+Rename field net/minecraft/tileentity/TileEntity/world[6650,6655]::world->field_145850_b
+Rename method net/minecraft/world/IBlockAccess/getTileEntity (Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/tileentity/TileEntity;[6665,6678]::getTileEntity->func_175625_s
+Rename field net/minecraft/tileentity/TileEntity/pos[6679,6682]::pos->field_174879_c
+Rename method net/minecraft/util/math/BlockPos/offset (Lnet/minecraft/util/EnumFacing;)Lnet/minecraft/util/math/BlockPos;[6694,6700]::offset->func_177972_a
+Rename method net/minecraft/util/EnumFacing/getOpposite ()Lnet/minecraft/util/EnumFacing;[6871,6882]::getOpposite->func_176734_d
+Rename method net/minecraft/util/EnumFacing/getOpposite ()Lnet/minecraft/util/EnumFacing;[6979,6990]::getOpposite->func_176734_d
+Rename method net/minecraft/util/EnumFacing/getOpposite ()Lnet/minecraft/util/EnumFacing;[7357,7368]::getOpposite->func_176734_d
+Rename method net/minecraft/util/EnumFacing/getOpposite ()Lnet/minecraft/util/EnumFacing;[7482,7493]::getOpposite->func_176734_d
+Rename method net/minecraft/util/EnumFacing/getOpposite ()Lnet/minecraft/util/EnumFacing;[7854,7865]::getOpposite->func_176734_d
+Rename method net/minecraft/util/EnumFacing/getOpposite ()Lnet/minecraft/util/EnumFacing;[7965,7976]::getOpposite->func_176734_d
+Rename method net/minecraft/tileentity/TileEntity/writeToNBT (Lnet/minecraft/nbt/NBTTagCompound;)Lnet/minecraft/nbt/NBTTagCompound;[8294,8304]::writeToNBT->func_189515_b
+Rename method net/minecraft/tileentity/TileEntity/writeToNBT (Lnet/minecraft/nbt/NBTTagCompound;)Lnet/minecraft/nbt/NBTTagCompound;[8350,8360]::writeToNBT->func_189515_b
+Rename method net/minecraft/nbt/NBTTagCompound/setInteger (Ljava/lang/String;I)V[8393,8403]::setInteger->func_74768_a
+Rename method net/minecraft/nbt/NBTTagCompound/setLong (Ljava/lang/String;J)V[8449,8456]::setLong->func_74772_a
+Rename method net/minecraft/nbt/NBTTagCompound/setBoolean (Ljava/lang/String;Z)V[8509,8519]::setBoolean->func_74757_a
+Rename method net/minecraft/tileentity/TileEntity/readFromNBT (Lnet/minecraft/nbt/NBTTagCompound;)V[8620,8631]::readFromNBT->func_145839_a
+Rename method net/minecraft/tileentity/TileEntity/readFromNBT (Lnet/minecraft/nbt/NBTTagCompound;)V[8676,8687]::readFromNBT->func_145839_a
+Rename method net/minecraft/nbt/NBTTagCompound/getInteger (Ljava/lang/String;)I[8734,8744]::getInteger->func_74762_e
+Rename method net/minecraft/nbt/NBTTagCompound/getLong (Ljava/lang/String;)J[8790,8797]::getLong->func_74763_f
+Rename method net/minecraft/nbt/NBTTagCompound/getBoolean (Ljava/lang/String;)Z[8852,8862]::getBoolean->func_74767_n
+Rename method net/minecraft/tileentity/TileEntity/markDirty ()V[10918,10927]::markDirty->func_70296_d
+Import: buildcraft.api.mj.IMjConnector
+Import: buildcraft.api.mj.IMjReceiver
+Import: buildcraft.api.mj.IMjPassiveProvider
+Import: buildcraft.api.mj.MjAPI
+Import: buildcraft.api.mj.IMjRedstoneReceiver
+Import: cofh.redstoneflux.api.IEnergyReceiver
+Import: net.minecraft.nbt.NBTTagCompound
+Import: net.minecraft.tileentity.TileEntity
+Import: net.minecraft.util.EnumFacing
+Import: net.minecraft.util.ITickable
+Import: net.minecraftforge.common.capabilities.Capability
+End  Processing: com/rfmjconverter/tiles/TileEnergyConverter.java
+

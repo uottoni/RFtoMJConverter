@@ -1,0 +1,40 @@
+Unsupposrted library path: D:\source\RFtoMJConverter\build\classes\java\api
+Unsupposrted library path: D:\source\RFtoMJConverter\build\resources\api
+Symbol range map extraction starting
+Processing 12 files
+startProcessing "buildcraft/api/mj/IMjConnector.java" md5: f5346073ee73cc7317c99fcda1569c39
+endProcessing "buildcraft/api/mj/IMjConnector.java"
+
+startProcessing "buildcraft/api/mj/IMjPassiveProvider.java" md5: 9158dbe8f837ead29c2940a8d2e232d7
+endProcessing "buildcraft/api/mj/IMjPassiveProvider.java"
+
+startProcessing "buildcraft/api/mj/IMjReceiver.java" md5: 99e091cdf748a267ecedf7ba531d5b3e
+endProcessing "buildcraft/api/mj/IMjReceiver.java"
+
+startProcessing "buildcraft/api/mj/IMjRedstoneReceiver.java" md5: f9f1fe189dc1471f7a38a8e29a1cc284
+endProcessing "buildcraft/api/mj/IMjRedstoneReceiver.java"
+
+startProcessing "buildcraft/api/mj/MjAPI.java" md5: a46ba7e0b17b1adcecb7551b39630fe9
+endProcessing "buildcraft/api/mj/MjAPI.java"
+
+startProcessing "com/rfmjconverter/RFMJConverter.java" md5: 9b50a8f9596d2cc7713e644f9758a5f5
+endProcessing "com/rfmjconverter/RFMJConverter.java"
+
+startProcessing "com/rfmjconverter/blocks/BlockEnergyConverter.java" md5: 40662bab1563568e34b44fe522b4a015
+endProcessing "com/rfmjconverter/blocks/BlockEnergyConverter.java"
+
+startProcessing "com/rfmjconverter/blocks/ModBlocks.java" md5: 9d0f44e24a5fe8caf1d70d7fc5bc3099
+endProcessing "com/rfmjconverter/blocks/ModBlocks.java"
+
+startProcessing "com/rfmjconverter/proxy/ClientProxy.java" md5: 66c972d4e8f8dffb5bf1f11a14e46d67
+endProcessing "com/rfmjconverter/proxy/ClientProxy.java"
+
+startProcessing "com/rfmjconverter/proxy/CommonProxy.java" md5: 8fd074be8778b9957159235cf14dccc2
+endProcessing "com/rfmjconverter/proxy/CommonProxy.java"
+
+startProcessing "com/rfmjconverter/proxy/ServerProxy.java" md5: f1ed27a34fb06686b06eaf60f13ed8dc
+endProcessing "com/rfmjconverter/proxy/ServerProxy.java"
+
+startProcessing "com/rfmjconverter/tiles/TileEnergyConverter.java" md5: 23f419f39462f406ef4d54a0eb79088c
+endProcessing "com/rfmjconverter/tiles/TileEnergyConverter.java"
+
